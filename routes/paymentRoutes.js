@@ -4,7 +4,7 @@ import { adminOnly, protect } from "../middleware/authMiddleware.js";
 
 const router = express.Router();
 
-router.get("/", protect, getPayments);
+router.get("/", getPayments);
 router.post("/", protect, adminOnly, addPayment);
 
 export default router;
